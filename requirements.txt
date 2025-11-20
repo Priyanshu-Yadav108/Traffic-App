@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+altair
+scikit-learn
+pymongo
+python-dateutil
